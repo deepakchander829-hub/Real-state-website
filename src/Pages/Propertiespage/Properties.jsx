@@ -2,9 +2,12 @@
 
 import React from 'react'
 
+import Navbar from '../../Components/navbar';
+
+
 const Properties = () => {
     return (
-        <div>Properties</div>
+        <div><Navbar /></div>
     )
 }
 
